@@ -1,0 +1,8 @@
+{
+  "excel_path": "data/ads_final.xlsx",
+  "output_dir": "outputs",
+  "tabpfn_checkpoint": "path/to/tabpfn-v2.6-classifier.ckpt",
+  "seeds": [42, 52, 62, 72, 82],
+  "workflow_name": "ads_threeclass_ecas",
+  "verbose": true
+}
